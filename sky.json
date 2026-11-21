@@ -1,7 +1,40 @@
 {
- "generated": "2026-11-19T15:44:52+00:00",
+ "generated": "2026-11-21T14:39:03+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-11-18",
+   "name": "STARLINK-4405",
+   "notable": false,
+   "yearsUp": 4.3,
+   "norad": 53201,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2022-07-22",
+   "intldes": "2022-084N"
+  },
+  {
+   "date": "2026-11-18",
+   "name": "STARLINK-4334",
+   "notable": false,
+   "yearsUp": 4.2,
+   "norad": 53665,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2022-08-31",
+   "intldes": "2022-105T"
+  },
+  {
+   "date": "2026-11-17",
+   "name": "STARLINK-1423",
+   "notable": false,
+   "yearsUp": 6.5,
+   "norad": 45710,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-06-04",
+   "intldes": "2020-035BF"
+  },
   {
    "date": "2026-11-17",
    "name": "STARLINK-4458",
@@ -92,17 +125,6 @@
   },
   {
    "date": "2026-11-14",
-   "name": "STARSHIP 15",
-   "notable": false,
-   "yearsUp": 0.0,
-   "norad": 101384,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2026-11-13",
-   "intldes": "2026-256AC"
-  },
-  {
-   "date": "2026-11-13",
    "name": "GHGSAT-C1",
    "notable": true,
    "yearsUp": 6.2,
@@ -113,54 +135,21 @@
    "intldes": "2020-061G"
   },
   {
-   "date": "2026-11-13",
-   "name": "STARLINK-1209",
+   "date": "2026-11-14",
+   "name": "STARSHIP-15",
    "notable": false,
-   "yearsUp": 6.7,
-   "norad": 45206,
+   "yearsUp": 0.0,
+   "norad": 101384,
    "type": "PAY",
    "owner": "US",
-   "launch": "2020-02-17",
-   "intldes": "2020-012AE"
-  },
-  {
-   "date": "2026-11-13",
-   "name": "STARLINK-1212",
-   "notable": false,
-   "yearsUp": 6.7,
-   "norad": 45223,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2020-02-17",
-   "intldes": "2020-012AX"
-  },
-  {
-   "date": "2026-11-13",
-   "name": "STARLINK-4389",
-   "notable": false,
-   "yearsUp": 4.3,
-   "norad": 53475,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2022-08-12",
-   "intldes": "2022-099L"
-  },
-  {
-   "date": "2026-11-12",
-   "name": "STARLINK-3620",
-   "notable": false,
-   "yearsUp": 4.7,
-   "norad": 51775,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2022-02-25",
-   "intldes": "2022-017H"
+   "launch": "2026-11-13",
+   "intldes": "2026-256AC"
   }
  ],
  "debris": {
-  "newThisWeek": 13,
-  "total": 35960,
-  "up": 12553,
+  "newThisWeek": 14,
+  "total": 35961,
+  "up": 12551,
   "history": [
    {
     "date": "2026-10-09",
@@ -316,6 +305,11 @@
     "date": "2026-11-19",
     "total": 35960,
     "up": 12553
+   },
+   {
+    "date": "2026-11-21",
+    "total": 35961,
+    "up": 12551
    }
   ]
  }
