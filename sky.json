@@ -1,7 +1,40 @@
 {
- "generated": "2026-11-21T14:39:03+00:00",
+ "generated": "2026-11-22T14:34:34+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-11-21",
+   "name": "JILIN-1 GAOFEN 3E",
+   "notable": true,
+   "yearsUp": 6.2,
+   "norad": 46457,
+   "type": "PAY",
+   "owner": "PRC",
+   "launch": "2020-09-15",
+   "intldes": "2020-065D"
+  },
+  {
+   "date": "2026-11-21",
+   "name": "STARLINK-31943",
+   "notable": false,
+   "yearsUp": 2.5,
+   "norad": 59878,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2024-05-24",
+   "intldes": "2024-098W"
+  },
+  {
+   "date": "2026-11-20",
+   "name": "STARLINK-1373",
+   "notable": false,
+   "yearsUp": 6.6,
+   "norad": 45544,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-04-22",
+   "intldes": "2020-025P"
+  },
   {
    "date": "2026-11-18",
    "name": "STARLINK-4405",
@@ -122,34 +155,12 @@
    "owner": "JPN",
    "launch": "2026-06-12",
    "intldes": "2026-132F"
-  },
-  {
-   "date": "2026-11-14",
-   "name": "GHGSAT-C1",
-   "notable": true,
-   "yearsUp": 6.2,
-   "norad": 46278,
-   "type": "PAY",
-   "owner": "CA",
-   "launch": "2020-09-03",
-   "intldes": "2020-061G"
-  },
-  {
-   "date": "2026-11-14",
-   "name": "STARSHIP-15",
-   "notable": false,
-   "yearsUp": 0.0,
-   "norad": 101384,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2026-11-13",
-   "intldes": "2026-256AC"
   }
  ],
  "debris": {
   "newThisWeek": 14,
   "total": 35961,
-  "up": 12551,
+  "up": 12549,
   "history": [
    {
     "date": "2026-10-09",
@@ -310,6 +321,11 @@
     "date": "2026-11-21",
     "total": 35961,
     "up": 12551
+   },
+   {
+    "date": "2026-11-22",
+    "total": 35961,
+    "up": 12549
    }
   ]
  }
