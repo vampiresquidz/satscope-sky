@@ -1,7 +1,51 @@
 {
- "generated": "2026-11-22T14:34:34+00:00",
+ "generated": "2026-11-23T18:07:42+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-11-22",
+   "name": "STARLINK-1286",
+   "notable": false,
+   "yearsUp": 6.7,
+   "norad": 45417,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-03-18",
+   "intldes": "2020-019BK"
+  },
+  {
+   "date": "2026-11-22",
+   "name": "STARLINK-3901",
+   "notable": false,
+   "yearsUp": 4.5,
+   "norad": 52574,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2022-05-13",
+   "intldes": "2022-051AQ"
+  },
+  {
+   "date": "2026-11-22",
+   "name": "STARLINK-31920",
+   "notable": false,
+   "yearsUp": 2.5,
+   "norad": 59907,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2024-05-28",
+   "intldes": "2024-100Y"
+  },
+  {
+   "date": "2026-11-22",
+   "name": "SCOT-1 (SCOT)",
+   "notable": false,
+   "yearsUp": 1.9,
+   "norad": 62617,
+   "type": "PAY",
+   "owner": "SING",
+   "launch": "2025-01-14",
+   "intldes": "2025-009J"
+  },
   {
    "date": "2026-11-21",
    "name": "JILIN-1 GAOFEN 3E",
@@ -12,6 +56,39 @@
    "owner": "PRC",
    "launch": "2020-09-15",
    "intldes": "2020-065D"
+  },
+  {
+   "date": "2026-11-21",
+   "name": "DRAGON CRS-35",
+   "notable": true,
+   "yearsUp": 0.1,
+   "norad": 101031,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2026-10-13",
+   "intldes": "2026-233A"
+  },
+  {
+   "date": "2026-11-21",
+   "name": "STARLINK-1465",
+   "notable": false,
+   "yearsUp": 6.4,
+   "norad": 45731,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-06-13",
+   "intldes": "2020-038B"
+  },
+  {
+   "date": "2026-11-21",
+   "name": "STARLINK-2160",
+   "notable": false,
+   "yearsUp": 5.7,
+   "norad": 47746,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2021-03-04",
+   "intldes": "2021-017AA"
   },
   {
    "date": "2026-11-21",
@@ -34,6 +111,17 @@
    "owner": "US",
    "launch": "2020-04-22",
    "intldes": "2020-025P"
+  },
+  {
+   "date": "2026-11-18",
+   "name": "ELECTRON KICK STAGE R/B",
+   "notable": true,
+   "yearsUp": 0.1,
+   "norad": 101148,
+   "type": "R/B",
+   "owner": "US",
+   "launch": "2026-10-23",
+   "intldes": "2026-239E"
   },
   {
    "date": "2026-11-18",
@@ -111,50 +199,6 @@
    "owner": "US",
    "launch": "2026-08-20",
    "intldes": "2026-191B"
-  },
-  {
-   "date": "2026-11-15",
-   "name": "STARLINK-1357",
-   "notable": false,
-   "yearsUp": 6.6,
-   "norad": 45565,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2020-04-22",
-   "intldes": "2020-025AL"
-  },
-  {
-   "date": "2026-11-15",
-   "name": "STARLINK-2644",
-   "notable": false,
-   "yearsUp": 5.5,
-   "norad": 48442,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2021-05-09",
-   "intldes": "2021-040Q"
-  },
-  {
-   "date": "2026-11-15",
-   "name": "STARLINK-11075 [DTC]",
-   "notable": false,
-   "yearsUp": 2.9,
-   "norad": 58706,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2024-01-03",
-   "intldes": "2024-002B"
-  },
-  {
-   "date": "2026-11-15",
-   "name": "HORN-R",
-   "notable": false,
-   "yearsUp": 0.4,
-   "norad": 69507,
-   "type": "PAY",
-   "owner": "JPN",
-   "launch": "2026-06-12",
-   "intldes": "2026-132F"
   }
  ],
  "debris": {
@@ -324,6 +368,11 @@
    },
    {
     "date": "2026-11-22",
+    "total": 35961,
+    "up": 12549
+   },
+   {
+    "date": "2026-11-23",
     "total": 35961,
     "up": 12549
    }
