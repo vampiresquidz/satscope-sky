@@ -1,7 +1,18 @@
 {
- "generated": "2026-11-23T18:07:42+00:00",
+ "generated": "2026-11-24T17:44:04+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-11-23",
+   "name": "STARLINK-1114",
+   "notable": false,
+   "yearsUp": 6.9,
+   "norad": 44927,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-01-07",
+   "intldes": "2020-001P"
+  },
   {
    "date": "2026-11-22",
    "name": "STARLINK-1286",
@@ -188,17 +199,6 @@
    "owner": "US",
    "launch": "2026-10-01",
    "intldes": "2026-227B"
-  },
-  {
-   "date": "2026-11-16",
-   "name": "ELECTRON R/B",
-   "notable": true,
-   "yearsUp": 0.2,
-   "norad": 100402,
-   "type": "R/B",
-   "owner": "US",
-   "launch": "2026-08-20",
-   "intldes": "2026-191B"
   }
  ],
  "debris": {
@@ -206,11 +206,6 @@
   "total": 35961,
   "up": 12549,
   "history": [
-   {
-    "date": "2026-10-09",
-    "total": 35911,
-    "up": 12532
-   },
    {
     "date": "2026-10-20",
     "total": 35939,
@@ -373,6 +368,11 @@
    },
    {
     "date": "2026-11-23",
+    "total": 35961,
+    "up": 12549
+   },
+   {
+    "date": "2026-11-24",
     "total": 35961,
     "up": 12549
    }
