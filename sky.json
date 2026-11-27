@@ -1,7 +1,51 @@
 {
- "generated": "2026-11-26T16:54:04+00:00",
+ "generated": "2026-11-27T16:39:37+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-11-26",
+   "name": "STARLINK-1193",
+   "notable": false,
+   "yearsUp": 6.8,
+   "norad": 45100,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-01-29",
+   "intldes": "2020-006BJ"
+  },
+  {
+   "date": "2026-11-26",
+   "name": "STARLINK-1321",
+   "notable": false,
+   "yearsUp": 6.6,
+   "norad": 45573,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-04-22",
+   "intldes": "2020-025AU"
+  },
+  {
+   "date": "2026-11-26",
+   "name": "STARLINK-1331",
+   "notable": false,
+   "yearsUp": 6.6,
+   "norad": 45578,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-04-22",
+   "intldes": "2020-025AZ"
+  },
+  {
+   "date": "2026-11-26",
+   "name": "USA 485",
+   "notable": false,
+   "yearsUp": 1.8,
+   "norad": 62756,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2025-01-21",
+   "intldes": "2025-014X"
+  },
   {
    "date": "2026-11-25",
    "name": "STARLINK-1270",
@@ -177,39 +221,6 @@
    "owner": "US",
    "launch": "2020-06-13",
    "intldes": "2020-038B"
-  },
-  {
-   "date": "2026-11-21",
-   "name": "STARLINK-2160",
-   "notable": false,
-   "yearsUp": 5.7,
-   "norad": 47746,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2021-03-04",
-   "intldes": "2021-017AA"
-  },
-  {
-   "date": "2026-11-21",
-   "name": "STARLINK-31943",
-   "notable": false,
-   "yearsUp": 2.5,
-   "norad": 59878,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2024-05-24",
-   "intldes": "2024-098W"
-  },
-  {
-   "date": "2026-11-20",
-   "name": "STARLINK-1373",
-   "notable": false,
-   "yearsUp": 6.6,
-   "norad": 45544,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2020-04-22",
-   "intldes": "2020-025P"
   }
  ],
  "debris": {
@@ -389,6 +400,11 @@
    },
    {
     "date": "2026-11-26",
+    "total": 35961,
+    "up": 12547
+   },
+   {
+    "date": "2026-11-27",
     "total": 35961,
     "up": 12547
    }
