@@ -1,7 +1,51 @@
 {
- "generated": "2026-11-28T15:31:20+00:00",
+ "generated": "2026-11-29T15:33:01+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-11-28",
+   "name": "BLOCK DM-SL R/B",
+   "notable": true,
+   "yearsUp": 18.7,
+   "norad": 32730,
+   "type": "R/B",
+   "owner": "SEAL",
+   "launch": "2008-03-19",
+   "intldes": "2008-013B"
+  },
+  {
+   "date": "2026-11-28",
+   "name": "SL-4 R/B",
+   "notable": true,
+   "yearsUp": 0.0,
+   "norad": 101458,
+   "type": "R/B",
+   "owner": "CIS",
+   "launch": "2026-11-24",
+   "intldes": "2026-263B"
+  },
+  {
+   "date": "2026-11-28",
+   "name": "STARLINK-1371",
+   "notable": false,
+   "yearsUp": 6.6,
+   "norad": 45542,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-04-22",
+   "intldes": "2020-025M"
+  },
+  {
+   "date": "2026-11-28",
+   "name": "STARLINK-4110",
+   "notable": false,
+   "yearsUp": 4.4,
+   "norad": 53166,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2022-07-17",
+   "intldes": "2022-083AL"
+  },
   {
    "date": "2026-11-27",
    "name": "STARLINK-4425",
@@ -177,50 +221,6 @@
    "owner": "US",
    "launch": "2020-01-07",
    "intldes": "2020-001P"
-  },
-  {
-   "date": "2026-11-22",
-   "name": "STARLINK-1286",
-   "notable": false,
-   "yearsUp": 6.7,
-   "norad": 45417,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2020-03-18",
-   "intldes": "2020-019BK"
-  },
-  {
-   "date": "2026-11-22",
-   "name": "STARLINK-3901",
-   "notable": false,
-   "yearsUp": 4.5,
-   "norad": 52574,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2022-05-13",
-   "intldes": "2022-051AQ"
-  },
-  {
-   "date": "2026-11-22",
-   "name": "STARLINK-31920",
-   "notable": false,
-   "yearsUp": 2.5,
-   "norad": 59907,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2024-05-28",
-   "intldes": "2024-100Y"
-  },
-  {
-   "date": "2026-11-22",
-   "name": "SCOT-1 (SCOT)",
-   "notable": false,
-   "yearsUp": 1.9,
-   "norad": 62617,
-   "type": "PAY",
-   "owner": "SING",
-   "launch": "2025-01-14",
-   "intldes": "2025-009J"
   }
  ],
  "debris": {
@@ -410,6 +410,11 @@
    },
    {
     "date": "2026-11-28",
+    "total": 35961,
+    "up": 12547
+   },
+   {
+    "date": "2026-11-29",
     "total": 35961,
     "up": 12547
    }
