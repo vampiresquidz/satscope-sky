@@ -1,7 +1,29 @@
 {
- "generated": "2026-11-29T15:33:01+00:00",
+ "generated": "2026-11-30T19:11:40+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-11-29",
+   "name": "STARLINK-1048",
+   "notable": false,
+   "yearsUp": 7.0,
+   "norad": 44753,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2019-11-11",
+   "intldes": "2019-074AS"
+  },
+  {
+   "date": "2026-11-29",
+   "name": "USA 486",
+   "notable": false,
+   "yearsUp": 1.9,
+   "norad": 62757,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2025-01-21",
+   "intldes": "2025-014Y"
+  },
   {
    "date": "2026-11-28",
    "name": "BLOCK DM-SL R/B",
@@ -45,6 +67,17 @@
    "owner": "US",
    "launch": "2022-07-17",
    "intldes": "2022-083AL"
+  },
+  {
+   "date": "2026-11-28",
+   "name": "STARLINK-30235",
+   "notable": false,
+   "yearsUp": 3.4,
+   "norad": 57294,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2023-07-10",
+   "intldes": "2023-096E"
   },
   {
    "date": "2026-11-27",
@@ -188,45 +221,12 @@
    "owner": "US",
    "launch": "2020-04-22",
    "intldes": "2020-025BL"
-  },
-  {
-   "date": "2026-11-24",
-   "name": "STARLINK-1456",
-   "notable": false,
-   "yearsUp": 6.5,
-   "norad": 45673,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2020-06-04",
-   "intldes": "2020-035S"
-  },
-  {
-   "date": "2026-11-23",
-   "name": "ARC-1",
-   "notable": true,
-   "yearsUp": 11.1,
-   "norad": 40969,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2015-10-08",
-   "intldes": "2015-058F"
-  },
-  {
-   "date": "2026-11-23",
-   "name": "STARLINK-1114",
-   "notable": false,
-   "yearsUp": 6.9,
-   "norad": 44927,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2020-01-07",
-   "intldes": "2020-001P"
   }
  ],
  "debris": {
   "newThisWeek": 0,
   "total": 35961,
-  "up": 12547,
+  "up": 12546,
   "history": [
    {
     "date": "2026-10-20",
@@ -417,6 +417,11 @@
     "date": "2026-11-29",
     "total": 35961,
     "up": 12547
+   },
+   {
+    "date": "2026-11-30",
+    "total": 35961,
+    "up": 12546
    }
   ]
  }
