@@ -1,7 +1,29 @@
 {
- "generated": "2026-12-02T02:27:40+00:00",
+ "generated": "2026-12-03T07:19:10+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-12-02",
+   "name": "STARLINK-3057",
+   "notable": false,
+   "yearsUp": 5.2,
+   "norad": 49139,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2021-09-14",
+   "intldes": "2021-082K"
+  },
+  {
+   "date": "2026-12-01",
+   "name": "RTU MIREA 1 (RS51S)",
+   "notable": false,
+   "yearsUp": 2.1,
+   "norad": 61785,
+   "type": "PAY",
+   "owner": "CIS",
+   "launch": "2024-11-04",
+   "intldes": "2024-199BC"
+  },
   {
    "date": "2026-11-30",
    "name": "ZHUQUE-2E R/B",
@@ -199,28 +221,6 @@
    "owner": "US",
    "launch": "2026-08-20",
    "intldes": "2026-191C"
-  },
-  {
-   "date": "2026-11-26",
-   "name": "STARLINK-1193",
-   "notable": false,
-   "yearsUp": 6.8,
-   "norad": 45100,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2020-01-29",
-   "intldes": "2020-006BJ"
-  },
-  {
-   "date": "2026-11-26",
-   "name": "STARLINK-1321",
-   "notable": false,
-   "yearsUp": 6.6,
-   "norad": 45573,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2020-04-22",
-   "intldes": "2020-025AU"
   }
  ],
  "debris": {
@@ -425,6 +425,11 @@
    },
    {
     "date": "2026-12-02",
+    "total": 35961,
+    "up": 12543
+   },
+   {
+    "date": "2026-12-03",
     "total": 35961,
     "up": 12543
    }
