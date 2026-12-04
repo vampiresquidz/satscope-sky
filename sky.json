@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-03T07:19:10+00:00",
+ "generated": "2026-12-04T14:50:14+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-12-03",
+   "name": "STARLINK-4422",
+   "notable": false,
+   "yearsUp": 4.3,
+   "norad": 53639,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2022-08-28",
+   "intldes": "2022-104BD"
+  },
   {
    "date": "2026-12-02",
    "name": "STARLINK-3057",
@@ -210,23 +221,12 @@
    "owner": "US",
    "launch": "2023-07-10",
    "intldes": "2023-096E"
-  },
-  {
-   "date": "2026-11-26",
-   "name": "ELECTRON KICK STAGE R/B",
-   "notable": true,
-   "yearsUp": 0.3,
-   "norad": 100403,
-   "type": "R/B",
-   "owner": "US",
-   "launch": "2026-08-20",
-   "intldes": "2026-191C"
   }
  ],
  "debris": {
   "newThisWeek": 0,
   "total": 35961,
-  "up": 12543,
+  "up": 12542,
   "history": [
    {
     "date": "2026-10-20",
@@ -432,6 +432,11 @@
     "date": "2026-12-03",
     "total": 35961,
     "up": 12543
+   },
+   {
+    "date": "2026-12-04",
+    "total": 35961,
+    "up": 12542
    }
   ]
  }
