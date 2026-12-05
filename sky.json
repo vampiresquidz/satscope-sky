@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-04T14:50:14+00:00",
+ "generated": "2026-12-05T15:37:23+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-12-04",
+   "name": "STARLINK-2253",
+   "notable": false,
+   "yearsUp": 5.6,
+   "norad": 48596,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2021-05-15",
+   "intldes": "2021-041AV"
+  },
   {
    "date": "2026-12-03",
    "name": "STARLINK-4422",
@@ -188,39 +199,6 @@
    "owner": "US",
    "launch": "2022-07-17",
    "intldes": "2022-083AL"
-  },
-  {
-   "date": "2026-11-27",
-   "name": "STARLINK-4425",
-   "notable": false,
-   "yearsUp": 4.4,
-   "norad": 53208,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2022-07-22",
-   "intldes": "2022-084V"
-  },
-  {
-   "date": "2026-11-27",
-   "name": "STARLINK-5134",
-   "notable": false,
-   "yearsUp": 4.1,
-   "norad": 53976,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2022-10-05",
-   "intldes": "2022-125N"
-  },
-  {
-   "date": "2026-11-27",
-   "name": "STARLINK-30235",
-   "notable": false,
-   "yearsUp": 3.4,
-   "norad": 57294,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2023-07-10",
-   "intldes": "2023-096E"
   }
  ],
  "debris": {
@@ -228,11 +206,6 @@
   "total": 35961,
   "up": 12542,
   "history": [
-   {
-    "date": "2026-10-20",
-    "total": 35939,
-    "up": 12547
-   },
    {
     "date": "2026-10-21",
     "total": 35939,
@@ -435,6 +408,11 @@
    },
    {
     "date": "2026-12-04",
+    "total": 35961,
+    "up": 12542
+   },
+   {
+    "date": "2026-12-05",
     "total": 35961,
     "up": 12542
    }
