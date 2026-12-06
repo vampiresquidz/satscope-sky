@@ -1,7 +1,29 @@
 {
- "generated": "2026-12-05T15:37:23+00:00",
+ "generated": "2026-12-06T15:39:18+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-12-05",
+   "name": "STARLINK-2145",
+   "notable": false,
+   "yearsUp": 5.6,
+   "norad": 48555,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2021-05-15",
+   "intldes": "2021-041C"
+  },
+  {
+   "date": "2026-12-05",
+   "name": "STARLINK-31704",
+   "notable": false,
+   "yearsUp": 2.6,
+   "norad": 59586,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2024-04-23",
+   "intldes": "2024-076Y"
+  },
   {
    "date": "2026-12-04",
    "name": "STARLINK-2253",
@@ -12,6 +34,17 @@
    "owner": "US",
    "launch": "2021-05-15",
    "intldes": "2021-041AV"
+  },
+  {
+   "date": "2026-12-04",
+   "name": "W-SERIES 7",
+   "notable": false,
+   "yearsUp": 0.1,
+   "norad": 101138,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2026-10-20",
+   "intldes": "2026-237AD"
   },
   {
    "date": "2026-12-03",
@@ -155,50 +188,6 @@
    "owner": "US",
    "launch": "2025-01-21",
    "intldes": "2025-014Y"
-  },
-  {
-   "date": "2026-11-28",
-   "name": "BLOCK DM-SL R/B",
-   "notable": true,
-   "yearsUp": 18.7,
-   "norad": 32730,
-   "type": "R/B",
-   "owner": "SEAL",
-   "launch": "2008-03-19",
-   "intldes": "2008-013B"
-  },
-  {
-   "date": "2026-11-28",
-   "name": "SL-4 R/B",
-   "notable": true,
-   "yearsUp": 0.0,
-   "norad": 101458,
-   "type": "R/B",
-   "owner": "CIS",
-   "launch": "2026-11-24",
-   "intldes": "2026-263B"
-  },
-  {
-   "date": "2026-11-28",
-   "name": "STARLINK-1371",
-   "notable": false,
-   "yearsUp": 6.6,
-   "norad": 45542,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2020-04-22",
-   "intldes": "2020-025M"
-  },
-  {
-   "date": "2026-11-28",
-   "name": "STARLINK-4110",
-   "notable": false,
-   "yearsUp": 4.4,
-   "norad": 53166,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2022-07-17",
-   "intldes": "2022-083AL"
   }
  ],
  "debris": {
@@ -206,11 +195,6 @@
   "total": 35961,
   "up": 12542,
   "history": [
-   {
-    "date": "2026-10-21",
-    "total": 35939,
-    "up": 12547
-   },
    {
     "date": "2026-10-22",
     "total": 35939,
@@ -413,6 +397,11 @@
    },
    {
     "date": "2026-12-05",
+    "total": 35961,
+    "up": 12542
+   },
+   {
+    "date": "2026-12-06",
     "total": 35961,
     "up": 12542
    }
