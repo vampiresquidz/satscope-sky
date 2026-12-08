@@ -1,7 +1,106 @@
 {
- "generated": "2026-12-06T15:39:18+00:00",
+ "generated": "2026-12-08T18:24:43+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-12-07",
+   "name": "ELECTRON R/B",
+   "notable": true,
+   "yearsUp": 0.0,
+   "norad": 101519,
+   "type": "R/B",
+   "owner": "US",
+   "launch": "2026-11-27",
+   "intldes": "2026-268C"
+  },
+  {
+   "date": "2026-12-07",
+   "name": "POLYTECH UNIVERSE-5",
+   "notable": false,
+   "yearsUp": 2.1,
+   "norad": 61745,
+   "type": "PAY",
+   "owner": "CIS",
+   "launch": "2024-11-04",
+   "intldes": "2024-199L"
+  },
+  {
+   "date": "2026-12-07",
+   "name": "SITRO-AIS 40",
+   "notable": false,
+   "yearsUp": 2.1,
+   "norad": 61776,
+   "type": "PAY",
+   "owner": "CIS",
+   "launch": "2024-11-04",
+   "intldes": "2024-199AT"
+  },
+  {
+   "date": "2026-12-06",
+   "name": "ZK-1A R/B",
+   "notable": true,
+   "yearsUp": 0.2,
+   "norad": 100789,
+   "type": "R/B",
+   "owner": "PRC",
+   "launch": "2026-09-20",
+   "intldes": "2026-220K"
+  },
+  {
+   "date": "2026-12-06",
+   "name": "STARLINK-2221",
+   "notable": false,
+   "yearsUp": 5.6,
+   "norad": 48571,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2021-05-15",
+   "intldes": "2021-041U"
+  },
+  {
+   "date": "2026-12-06",
+   "name": "STARLINK-2252",
+   "notable": false,
+   "yearsUp": 5.6,
+   "norad": 48595,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2021-05-15",
+   "intldes": "2021-041AU"
+  },
+  {
+   "date": "2026-12-06",
+   "name": "STARLINK-3591",
+   "notable": false,
+   "yearsUp": 4.8,
+   "norad": 51870,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2022-03-03",
+   "intldes": "2022-022U"
+  },
+  {
+   "date": "2026-12-06",
+   "name": "STARLINK-3936",
+   "notable": false,
+   "yearsUp": 4.6,
+   "norad": 52674,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2022-05-18",
+   "intldes": "2022-053U"
+  },
+  {
+   "date": "2026-12-05",
+   "name": "RISAT-1",
+   "notable": true,
+   "yearsUp": 14.6,
+   "norad": 38248,
+   "type": "PAY",
+   "owner": "IND",
+   "launch": "2012-04-26",
+   "intldes": "2012-017A"
+  },
   {
    "date": "2026-12-05",
    "name": "STARLINK-2145",
@@ -12,6 +111,17 @@
    "owner": "US",
    "launch": "2021-05-15",
    "intldes": "2021-041C"
+  },
+  {
+   "date": "2026-12-05",
+   "name": "STARLINK-2222",
+   "notable": false,
+   "yearsUp": 5.6,
+   "norad": 48572,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2021-05-15",
+   "intldes": "2021-041V"
   },
   {
    "date": "2026-12-05",
@@ -78,133 +188,13 @@
    "owner": "CIS",
    "launch": "2024-11-04",
    "intldes": "2024-199BC"
-  },
-  {
-   "date": "2026-11-30",
-   "name": "ZHUQUE-2E R/B",
-   "notable": true,
-   "yearsUp": 0.5,
-   "norad": 69095,
-   "type": "R/B",
-   "owner": "PRC",
-   "launch": "2026-05-14",
-   "intldes": "2026-105A"
-  },
-  {
-   "date": "2026-11-30",
-   "name": "STARLINK-4402",
-   "notable": false,
-   "yearsUp": 4.3,
-   "norad": 53509,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2022-08-12",
-   "intldes": "2022-099AW"
-  },
-  {
-   "date": "2026-11-30",
-   "name": "STARLINK-4406",
-   "notable": false,
-   "yearsUp": 4.2,
-   "norad": 53667,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2022-08-31",
-   "intldes": "2022-105V"
-  },
-  {
-   "date": "2026-11-30",
-   "name": "FLOCK 4Q-27",
-   "notable": false,
-   "yearsUp": 3.1,
-   "norad": 58282,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2023-11-11",
-   "intldes": "2023-174AC"
-  },
-  {
-   "date": "2026-11-30",
-   "name": "MESAT1",
-   "notable": false,
-   "yearsUp": 2.4,
-   "norad": 60209,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2024-07-04",
-   "intldes": "2024-125G"
-  },
-  {
-   "date": "2026-11-30",
-   "name": "FLOCK 4BE-2",
-   "notable": false,
-   "yearsUp": 2.3,
-   "norad": 60511,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2024-08-16",
-   "intldes": "2024-149AV"
-  },
-  {
-   "date": "2026-11-29",
-   "name": "SHENZHOU-23 (SZ-23)",
-   "notable": true,
-   "yearsUp": 0.5,
-   "norad": 69180,
-   "type": "PAY",
-   "owner": "PRC",
-   "launch": "2026-05-24",
-   "intldes": "2026-113A"
-  },
-  {
-   "date": "2026-11-29",
-   "name": "STARLINK-1048",
-   "notable": false,
-   "yearsUp": 7.0,
-   "norad": 44753,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2019-11-11",
-   "intldes": "2019-074AS"
-  },
-  {
-   "date": "2026-11-29",
-   "name": "CATSAT",
-   "notable": false,
-   "yearsUp": 2.4,
-   "norad": 60246,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2024-07-04",
-   "intldes": "2024-125J"
-  },
-  {
-   "date": "2026-11-29",
-   "name": "USA 486",
-   "notable": false,
-   "yearsUp": 1.9,
-   "norad": 62757,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2025-01-21",
-   "intldes": "2025-014Y"
   }
  ],
  "debris": {
   "newThisWeek": 0,
   "total": 35961,
-  "up": 12542,
+  "up": 12541,
   "history": [
-   {
-    "date": "2026-10-22",
-    "total": 35939,
-    "up": 12547
-   },
-   {
-    "date": "2026-10-23",
-    "total": 35939,
-    "up": 12546
-   },
    {
     "date": "2026-10-24",
     "total": 35939,
@@ -404,6 +394,11 @@
     "date": "2026-12-06",
     "total": 35961,
     "up": 12542
+   },
+   {
+    "date": "2026-12-08",
+    "total": 35961,
+    "up": 12541
    }
   ]
  }
