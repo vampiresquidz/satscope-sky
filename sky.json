@@ -1,7 +1,29 @@
 {
- "generated": "2026-12-10T22:42:15+00:00",
+ "generated": "2026-12-11T23:29:36+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-12-11",
+   "name": "DJIBOUTI-1B",
+   "notable": false,
+   "yearsUp": 2.0,
+   "norad": 62402,
+   "type": "PAY",
+   "owner": "DJI",
+   "launch": "2024-12-21",
+   "intldes": "2024-247AB"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "CZ-2F R/B",
+   "notable": true,
+   "yearsUp": 0.0,
+   "norad": 101513,
+   "type": "R/B",
+   "owner": "PRC",
+   "launch": "2026-11-25",
+   "intldes": "2026-266B"
+  },
   {
    "date": "2026-12-09",
    "name": "STARLINK-1080",
@@ -199,34 +221,12 @@
    "owner": "CIS",
    "launch": "2024-11-04",
    "intldes": "2024-199AT"
-  },
-  {
-   "date": "2026-12-06",
-   "name": "ZK-1A R/B",
-   "notable": true,
-   "yearsUp": 0.2,
-   "norad": 100789,
-   "type": "R/B",
-   "owner": "PRC",
-   "launch": "2026-09-20",
-   "intldes": "2026-220K"
-  },
-  {
-   "date": "2026-12-06",
-   "name": "STARLINK-2221",
-   "notable": false,
-   "yearsUp": 5.6,
-   "norad": 48571,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2021-05-15",
-   "intldes": "2021-041U"
   }
  ],
  "debris": {
   "newThisWeek": 0,
   "total": 35961,
-  "up": 12536,
+  "up": 12533,
   "history": [
    {
     "date": "2026-10-27",
@@ -432,6 +432,11 @@
     "date": "2026-12-10",
     "total": 35961,
     "up": 12536
+   },
+   {
+    "date": "2026-12-11",
+    "total": 35961,
+    "up": 12533
    }
   ]
  }
