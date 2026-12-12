@@ -1,7 +1,29 @@
 {
- "generated": "2026-12-11T23:29:36+00:00",
+ "generated": "2026-12-12T22:10:23+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-12-11",
+   "name": "GXIBA-1",
+   "notable": true,
+   "yearsUp": 28.1,
+   "norad": 67685,
+   "type": "PAY",
+   "owner": "MEX",
+   "launch": "1998-11-20",
+   "intldes": "1998-067YC"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "SITRO-AIS 46",
+   "notable": false,
+   "yearsUp": 2.1,
+   "norad": 61774,
+   "type": "PAY",
+   "owner": "CIS",
+   "launch": "2024-11-04",
+   "intldes": "2024-199AR"
+  },
   {
    "date": "2026-12-11",
    "name": "DJIBOUTI-1B",
@@ -199,40 +221,13 @@
    "owner": "JPN",
    "launch": "2024-02-18",
    "intldes": "2024-034A"
-  },
-  {
-   "date": "2026-12-07",
-   "name": "POLYTECH UNIVERSE-5",
-   "notable": false,
-   "yearsUp": 2.1,
-   "norad": 61745,
-   "type": "PAY",
-   "owner": "CIS",
-   "launch": "2024-11-04",
-   "intldes": "2024-199L"
-  },
-  {
-   "date": "2026-12-07",
-   "name": "SITRO-AIS 40",
-   "notable": false,
-   "yearsUp": 2.1,
-   "norad": 61776,
-   "type": "PAY",
-   "owner": "CIS",
-   "launch": "2024-11-04",
-   "intldes": "2024-199AT"
   }
  ],
  "debris": {
   "newThisWeek": 0,
   "total": 35961,
-  "up": 12533,
+  "up": 12532,
   "history": [
-   {
-    "date": "2026-10-27",
-    "total": 35943,
-    "up": 12548
-   },
    {
     "date": "2026-10-28",
     "total": 35943,
@@ -437,6 +432,11 @@
     "date": "2026-12-11",
     "total": 35961,
     "up": 12533
+   },
+   {
+    "date": "2026-12-12",
+    "total": 35961,
+    "up": 12532
    }
   ]
  }
