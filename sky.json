@@ -1,7 +1,51 @@
 {
- "generated": "2026-12-12T22:10:23+00:00",
+ "generated": "2026-12-13T21:34:43+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-12-13",
+   "name": "STARLINK-2237",
+   "notable": false,
+   "yearsUp": 5.6,
+   "norad": 48583,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2021-05-15",
+   "intldes": "2021-041AG"
+  },
+  {
+   "date": "2026-12-12",
+   "name": "CZ-2D R/B",
+   "notable": true,
+   "yearsUp": 21.4,
+   "norad": 28738,
+   "type": "R/B",
+   "owner": "PRC",
+   "launch": "2005-07-05",
+   "intldes": "2005-024B"
+  },
+  {
+   "date": "2026-12-12",
+   "name": "STARLINK-1302",
+   "notable": false,
+   "yearsUp": 6.7,
+   "norad": 45375,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-03-18",
+   "intldes": "2020-019R"
+  },
+  {
+   "date": "2026-12-12",
+   "name": "STARLINK-31104",
+   "notable": false,
+   "yearsUp": 3.0,
+   "norad": 58672,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2023-12-29",
+   "intldes": "2023-211F"
+  },
   {
    "date": "2026-12-11",
    "name": "GXIBA-1",
@@ -12,6 +56,17 @@
    "owner": "MEX",
    "launch": "1998-11-20",
    "intldes": "1998-067YC"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "STARLINK-30492",
+   "notable": false,
+   "yearsUp": 3.2,
+   "norad": 57921,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2023-09-24",
+   "intldes": "2023-147J"
   },
   {
    "date": "2026-12-11",
@@ -166,61 +221,6 @@
    "owner": "US",
    "launch": "2022-03-19",
    "intldes": "2022-029AA"
-  },
-  {
-   "date": "2026-12-08",
-   "name": "FLOCK 4Q-7",
-   "notable": false,
-   "yearsUp": 3.1,
-   "norad": 58318,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2023-11-11",
-   "intldes": "2023-174BQ"
-  },
-  {
-   "date": "2026-12-08",
-   "name": "STARLINK-32784",
-   "notable": false,
-   "yearsUp": 1.9,
-   "norad": 62607,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2025-01-13",
-   "intldes": "2025-008W"
-  },
-  {
-   "date": "2026-12-07",
-   "name": "ELECTRON KICK STAGE R/B",
-   "notable": true,
-   "yearsUp": 0.7,
-   "norad": 68293,
-   "type": "R/B",
-   "owner": "US",
-   "launch": "2026-03-20",
-   "intldes": "2026-056C"
-  },
-  {
-   "date": "2026-12-07",
-   "name": "ELECTRON R/B",
-   "notable": true,
-   "yearsUp": 0.0,
-   "norad": 101519,
-   "type": "R/B",
-   "owner": "US",
-   "launch": "2026-11-27",
-   "intldes": "2026-268C"
-  },
-  {
-   "date": "2026-12-07",
-   "name": "ADRAS-J",
-   "notable": false,
-   "yearsUp": 2.8,
-   "norad": 58992,
-   "type": "PAY",
-   "owner": "JPN",
-   "launch": "2024-02-18",
-   "intldes": "2024-034A"
   }
  ],
  "debris": {
@@ -228,11 +228,6 @@
   "total": 35961,
   "up": 12532,
   "history": [
-   {
-    "date": "2026-10-28",
-    "total": 35943,
-    "up": 12547
-   },
    {
     "date": "2026-10-29",
     "total": 35943,
@@ -435,6 +430,11 @@
    },
    {
     "date": "2026-12-12",
+    "total": 35961,
+    "up": 12532
+   },
+   {
+    "date": "2026-12-13",
     "total": 35961,
     "up": 12532
    }
