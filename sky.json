@@ -1,7 +1,29 @@
 {
- "generated": "2026-12-15T01:41:52+00:00",
+ "generated": "2026-12-16T17:13:44+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-12-15",
+   "name": "STARLINK-1493",
+   "notable": false,
+   "yearsUp": 6.5,
+   "norad": 45759,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-06-13",
+   "intldes": "2020-038AF"
+  },
+  {
+   "date": "2026-12-15",
+   "name": "STARLINK-2757",
+   "notable": false,
+   "yearsUp": 5.6,
+   "norad": 48604,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2021-05-15",
+   "intldes": "2021-041BD"
+  },
   {
    "date": "2026-12-14",
    "name": "STARLINK-2214",
@@ -67,6 +89,17 @@
    "owner": "US",
    "launch": "2020-03-18",
    "intldes": "2020-019R"
+  },
+  {
+   "date": "2026-12-12",
+   "name": "FLOCK 4Q-28",
+   "notable": false,
+   "yearsUp": 3.1,
+   "norad": 58280,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2023-11-11",
+   "intldes": "2023-174AA"
   },
   {
    "date": "2026-12-12",
@@ -188,51 +221,13 @@
    "owner": "US",
    "launch": "2021-05-15",
    "intldes": "2021-041AW"
-  },
-  {
-   "date": "2026-12-09",
-   "name": "STARLINK-30186",
-   "notable": false,
-   "yearsUp": 3.4,
-   "norad": 57470,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2023-07-28",
-   "intldes": "2023-107P"
-  },
-  {
-   "date": "2026-12-08",
-   "name": "STARLINK-1277",
-   "notable": false,
-   "yearsUp": 6.7,
-   "norad": 45369,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2020-03-18",
-   "intldes": "2020-019K"
-  },
-  {
-   "date": "2026-12-08",
-   "name": "STARLINK-1821",
-   "notable": false,
-   "yearsUp": 6.1,
-   "norad": 46718,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2020-10-18",
-   "intldes": "2020-073BA"
   }
  ],
  "debris": {
-  "newThisWeek": 0,
-  "total": 35961,
-  "up": 12532,
+  "newThisWeek": 4,
+  "total": 35965,
+  "up": 12535,
   "history": [
-   {
-    "date": "2026-10-31",
-    "total": 35943,
-    "up": 12546
-   },
    {
     "date": "2026-11-01",
     "total": 35943,
@@ -432,6 +427,11 @@
     "date": "2026-12-15",
     "total": 35961,
     "up": 12532
+   },
+   {
+    "date": "2026-12-16",
+    "total": 35965,
+    "up": 12535
    }
   ]
  }
