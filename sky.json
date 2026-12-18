@@ -1,7 +1,84 @@
 {
- "generated": "2026-12-17T13:02:53+00:00",
+ "generated": "2026-12-18T12:44:09+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-12-17",
+   "name": "STARLINK-1394",
+   "notable": false,
+   "yearsUp": 6.5,
+   "norad": 45679,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-06-04",
+   "intldes": "2020-035Y"
+  },
+  {
+   "date": "2026-12-17",
+   "name": "STARLINK-1480",
+   "notable": false,
+   "yearsUp": 6.5,
+   "norad": 45741,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-06-13",
+   "intldes": "2020-038M"
+  },
+  {
+   "date": "2026-12-17",
+   "name": "SKYKRAFT-1",
+   "notable": false,
+   "yearsUp": 4.0,
+   "norad": 55041,
+   "type": "PAY",
+   "owner": "AUS",
+   "launch": "2023-01-03",
+   "intldes": "2023-001AJ"
+  },
+  {
+   "date": "2026-12-17",
+   "name": "STARLINK-34052",
+   "notable": false,
+   "yearsUp": 1.6,
+   "norad": 63874,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2025-05-10",
+   "intldes": "2025-094L"
+  },
+  {
+   "date": "2026-12-17",
+   "name": "STARLINK-34344",
+   "notable": false,
+   "yearsUp": 1.6,
+   "norad": 64159,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2025-05-27",
+   "intldes": "2025-112P"
+  },
+  {
+   "date": "2026-12-16",
+   "name": "CZ-3B R/B",
+   "notable": true,
+   "yearsUp": 1.1,
+   "norad": 66176,
+   "type": "R/B",
+   "owner": "PRC",
+   "launch": "2025-10-26",
+   "intldes": "2025-242B"
+  },
+  {
+   "date": "2026-12-16",
+   "name": "OBJECT A",
+   "notable": false,
+   "yearsUp": 2.3,
+   "norad": 60745,
+   "type": "PAY",
+   "owner": "PRC",
+   "launch": "2024-08-29",
+   "intldes": "2024-153A"
+  },
   {
    "date": "2026-12-16",
    "name": "STARLINK-35245",
@@ -144,62 +221,13 @@
    "owner": "MEX",
    "launch": "1998-11-20",
    "intldes": "1998-067YC"
-  },
-  {
-   "date": "2026-12-11",
-   "name": "STARLINK-30492",
-   "notable": false,
-   "yearsUp": 3.2,
-   "norad": 57921,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2023-09-24",
-   "intldes": "2023-147J"
-  },
-  {
-   "date": "2026-12-11",
-   "name": "SITRO-AIS 46",
-   "notable": false,
-   "yearsUp": 2.1,
-   "norad": 61774,
-   "type": "PAY",
-   "owner": "CIS",
-   "launch": "2024-11-04",
-   "intldes": "2024-199AR"
-  },
-  {
-   "date": "2026-12-11",
-   "name": "DJIBOUTI-1B",
-   "notable": false,
-   "yearsUp": 2.0,
-   "norad": 62402,
-   "type": "PAY",
-   "owner": "DJI",
-   "launch": "2024-12-21",
-   "intldes": "2024-247AB"
-  },
-  {
-   "date": "2026-12-10",
-   "name": "CZ-2F R/B",
-   "notable": true,
-   "yearsUp": 0.0,
-   "norad": 101513,
-   "type": "R/B",
-   "owner": "PRC",
-   "launch": "2026-11-25",
-   "intldes": "2026-266B"
   }
  ],
  "debris": {
   "newThisWeek": 8,
   "total": 35969,
-  "up": 12539,
+  "up": 12535,
   "history": [
-   {
-    "date": "2026-11-02",
-    "total": 35943,
-    "up": 12543
-   },
    {
     "date": "2026-11-03",
     "total": 35943,
@@ -399,6 +427,11 @@
     "date": "2026-12-17",
     "total": 35969,
     "up": 12539
+   },
+   {
+    "date": "2026-12-18",
+    "total": 35969,
+    "up": 12535
    }
   ]
  }
