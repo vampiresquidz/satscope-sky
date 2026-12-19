@@ -1,7 +1,29 @@
 {
- "generated": "2026-12-18T12:44:09+00:00",
+ "generated": "2026-12-19T12:05:48+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-12-18",
+   "name": "GLOBAL-4",
+   "notable": true,
+   "yearsUp": 7.3,
+   "norad": 44499,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2019-08-19",
+   "intldes": "2019-054E"
+  },
+  {
+   "date": "2026-12-18",
+   "name": "STARLINK-5823",
+   "notable": false,
+   "yearsUp": 3.8,
+   "norad": 55786,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2023-03-03",
+   "intldes": "2023-028AX"
+  },
   {
    "date": "2026-12-17",
    "name": "STARLINK-1394",
@@ -199,40 +221,13 @@
    "owner": "US",
    "launch": "2023-11-11",
    "intldes": "2023-174AA"
-  },
-  {
-   "date": "2026-12-12",
-   "name": "STARLINK-31104",
-   "notable": false,
-   "yearsUp": 3.0,
-   "norad": 58672,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2023-12-29",
-   "intldes": "2023-211F"
-  },
-  {
-   "date": "2026-12-11",
-   "name": "GXIBA-1",
-   "notable": true,
-   "yearsUp": 28.1,
-   "norad": 67685,
-   "type": "PAY",
-   "owner": "MEX",
-   "launch": "1998-11-20",
-   "intldes": "1998-067YC"
   }
  ],
  "debris": {
   "newThisWeek": 8,
   "total": 35969,
-  "up": 12535,
+  "up": 12534,
   "history": [
-   {
-    "date": "2026-11-03",
-    "total": 35943,
-    "up": 12541
-   },
    {
     "date": "2026-11-04",
     "total": 35947,
@@ -432,6 +427,11 @@
     "date": "2026-12-18",
     "total": 35969,
     "up": 12535
+   },
+   {
+    "date": "2026-12-19",
+    "total": 35969,
+    "up": 12534
    }
   ]
  }
