@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T12:05:48+00:00",
+ "generated": "2026-12-20T12:15:06+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
   {
@@ -12,6 +12,17 @@
    "owner": "US",
    "launch": "2019-08-19",
    "intldes": "2019-054E"
+  },
+  {
+   "date": "2026-12-18",
+   "name": "STARLINK-5040",
+   "notable": false,
+   "yearsUp": 4.2,
+   "norad": 53914,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2022-09-24",
+   "intldes": "2022-119AE"
   },
   {
    "date": "2026-12-18",
@@ -188,51 +199,13 @@
    "owner": "US",
    "launch": "2021-05-15",
    "intldes": "2021-041AG"
-  },
-  {
-   "date": "2026-12-12",
-   "name": "CZ-2D R/B",
-   "notable": true,
-   "yearsUp": 21.4,
-   "norad": 28738,
-   "type": "R/B",
-   "owner": "PRC",
-   "launch": "2005-07-05",
-   "intldes": "2005-024B"
-  },
-  {
-   "date": "2026-12-12",
-   "name": "STARLINK-1302",
-   "notable": false,
-   "yearsUp": 6.7,
-   "norad": 45375,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2020-03-18",
-   "intldes": "2020-019R"
-  },
-  {
-   "date": "2026-12-12",
-   "name": "FLOCK 4Q-28",
-   "notable": false,
-   "yearsUp": 3.1,
-   "norad": 58280,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2023-11-11",
-   "intldes": "2023-174AA"
   }
  ],
  "debris": {
   "newThisWeek": 8,
   "total": 35969,
-  "up": 12534,
+  "up": 12533,
   "history": [
-   {
-    "date": "2026-11-04",
-    "total": 35947,
-    "up": 12544
-   },
    {
     "date": "2026-11-05",
     "total": 35947,
@@ -432,6 +405,11 @@
     "date": "2026-12-19",
     "total": 35969,
     "up": 12534
+   },
+   {
+    "date": "2026-12-20",
+    "total": 35969,
+    "up": 12533
    }
   ]
  }
