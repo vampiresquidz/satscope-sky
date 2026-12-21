@@ -1,7 +1,62 @@
 {
- "generated": "2026-12-20T12:15:06+00:00",
+ "generated": "2026-12-21T15:18:46+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-12-20",
+   "name": "ELECTRON R/B",
+   "notable": true,
+   "yearsUp": 0.1,
+   "norad": 101258,
+   "type": "R/B",
+   "owner": "US",
+   "launch": "2026-11-02",
+   "intldes": "2026-247B"
+  },
+  {
+   "date": "2026-12-20",
+   "name": "STARLINK-4394",
+   "notable": false,
+   "yearsUp": 4.4,
+   "norad": 53467,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2022-08-12",
+   "intldes": "2022-099C"
+  },
+  {
+   "date": "2026-12-20",
+   "name": "STARLINK-30191",
+   "notable": false,
+   "yearsUp": 3.4,
+   "norad": 57413,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2023-07-20",
+   "intldes": "2023-102K"
+  },
+  {
+   "date": "2026-12-19",
+   "name": "STARLINK-1166",
+   "notable": false,
+   "yearsUp": 6.9,
+   "norad": 45060,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-01-29",
+   "intldes": "2020-006S"
+  },
+  {
+   "date": "2026-12-19",
+   "name": "FLOCK 4G-13",
+   "notable": false,
+   "yearsUp": 1.9,
+   "norad": 62621,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2025-01-14",
+   "intldes": "2025-009N"
+  },
   {
    "date": "2026-12-18",
    "name": "GLOBAL-4",
@@ -166,51 +221,13 @@
    "owner": "US",
    "launch": "2021-05-15",
    "intldes": "2021-041P"
-  },
-  {
-   "date": "2026-12-14",
-   "name": "STARLINK-2241",
-   "notable": false,
-   "yearsUp": 5.6,
-   "norad": 48586,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2021-05-15",
-   "intldes": "2021-041AK"
-  },
-  {
-   "date": "2026-12-13",
-   "name": "STARLINK-1458",
-   "notable": false,
-   "yearsUp": 6.5,
-   "norad": 45675,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2020-06-04",
-   "intldes": "2020-035U"
-  },
-  {
-   "date": "2026-12-13",
-   "name": "STARLINK-2237",
-   "notable": false,
-   "yearsUp": 5.6,
-   "norad": 48583,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2021-05-15",
-   "intldes": "2021-041AG"
   }
  ],
  "debris": {
-  "newThisWeek": 8,
+  "newThisWeek": 7,
   "total": 35969,
   "up": 12533,
   "history": [
-   {
-    "date": "2026-11-05",
-    "total": 35947,
-    "up": 12543
-   },
    {
     "date": "2026-11-06",
     "total": 35947,
@@ -408,6 +425,11 @@
    },
    {
     "date": "2026-12-20",
+    "total": 35969,
+    "up": 12533
+   },
+   {
+    "date": "2026-12-21",
     "total": 35969,
     "up": 12533
    }
