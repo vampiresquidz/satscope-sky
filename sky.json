@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T15:18:46+00:00",
+ "generated": "2026-12-22T13:59:37+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
   {
@@ -45,6 +45,17 @@
    "owner": "US",
    "launch": "2020-01-29",
    "intldes": "2020-006S"
+  },
+  {
+   "date": "2026-12-19",
+   "name": "JILIN-1 GAOFEN 03D08",
+   "notable": false,
+   "yearsUp": 4.1,
+   "norad": 54251,
+   "type": "PAY",
+   "owner": "PRC",
+   "launch": "2022-11-16",
+   "intldes": "2022-155A"
   },
   {
    "date": "2026-12-19",
@@ -210,29 +221,13 @@
    "owner": "US",
    "launch": "2023-07-20",
    "intldes": "2023-102L"
-  },
-  {
-   "date": "2026-12-14",
-   "name": "STARLINK-2214",
-   "notable": false,
-   "yearsUp": 5.6,
-   "norad": 48566,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2021-05-15",
-   "intldes": "2021-041P"
   }
  ],
  "debris": {
-  "newThisWeek": 7,
+  "newThisWeek": 8,
   "total": 35969,
   "up": 12533,
   "history": [
-   {
-    "date": "2026-11-06",
-    "total": 35947,
-    "up": 12542
-   },
    {
     "date": "2026-11-07",
     "total": 35947,
@@ -430,6 +425,11 @@
    },
    {
     "date": "2026-12-21",
+    "total": 35969,
+    "up": 12533
+   },
+   {
+    "date": "2026-12-22",
     "total": 35969,
     "up": 12533
    }
