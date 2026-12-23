@@ -1,7 +1,51 @@
 {
- "generated": "2026-12-22T13:59:37+00:00",
+ "generated": "2026-12-23T13:48:01+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-12-22",
+   "name": "JILIN-1 GAOFEN 3F",
+   "notable": true,
+   "yearsUp": 6.3,
+   "norad": 46458,
+   "type": "PAY",
+   "owner": "PRC",
+   "launch": "2020-09-15",
+   "intldes": "2020-065E"
+  },
+  {
+   "date": "2026-12-22",
+   "name": "HAWK-3C",
+   "notable": true,
+   "yearsUp": 5.5,
+   "norad": 48948,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2021-06-30",
+   "intldes": "2021-059BX"
+  },
+  {
+   "date": "2026-12-22",
+   "name": "HAWK-3A",
+   "notable": true,
+   "yearsUp": 5.5,
+   "norad": 48957,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2021-06-30",
+   "intldes": "2021-059CG"
+  },
+  {
+   "date": "2026-12-21",
+   "name": "HAWK-3B",
+   "notable": true,
+   "yearsUp": 5.5,
+   "norad": 48931,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2021-06-30",
+   "intldes": "2021-059BE"
+  },
   {
    "date": "2026-12-20",
    "name": "ELECTRON R/B",
@@ -177,62 +221,13 @@
    "owner": "PRC",
    "launch": "2024-08-29",
    "intldes": "2024-153A"
-  },
-  {
-   "date": "2026-12-16",
-   "name": "STARLINK-35245",
-   "notable": false,
-   "yearsUp": 1.3,
-   "norad": 65599,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2025-09-13",
-   "intldes": "2025-207H"
-  },
-  {
-   "date": "2026-12-15",
-   "name": "STARLINK-1493",
-   "notable": false,
-   "yearsUp": 6.5,
-   "norad": 45759,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2020-06-13",
-   "intldes": "2020-038AF"
-  },
-  {
-   "date": "2026-12-15",
-   "name": "STARLINK-2757",
-   "notable": false,
-   "yearsUp": 5.6,
-   "norad": 48604,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2021-05-15",
-   "intldes": "2021-041BD"
-  },
-  {
-   "date": "2026-12-15",
-   "name": "STARLINK-30193",
-   "notable": false,
-   "yearsUp": 3.4,
-   "norad": 57414,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2023-07-20",
-   "intldes": "2023-102L"
   }
  ],
  "debris": {
-  "newThisWeek": 8,
+  "newThisWeek": 4,
   "total": 35969,
-  "up": 12533,
+  "up": 12532,
   "history": [
-   {
-    "date": "2026-11-07",
-    "total": 35947,
-    "up": 12542
-   },
    {
     "date": "2026-11-08",
     "total": 35947,
@@ -432,6 +427,11 @@
     "date": "2026-12-22",
     "total": 35969,
     "up": 12533
+   },
+   {
+    "date": "2026-12-23",
+    "total": 35969,
+    "up": 12532
    }
   ]
  }
