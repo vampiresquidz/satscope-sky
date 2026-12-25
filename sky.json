@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:52:16+00:00",
+ "generated": "2026-12-25T13:45:40+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
   {
@@ -45,6 +45,17 @@
    "owner": "US",
    "launch": "2021-06-30",
    "intldes": "2021-059CG"
+  },
+  {
+   "date": "2026-12-22",
+   "name": "STARSHIP-16",
+   "notable": false,
+   "yearsUp": 0.0,
+   "norad": 101777,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2026-12-21",
+   "intldes": "2026-292AA"
   },
   {
    "date": "2026-12-21",
@@ -155,61 +166,6 @@
    "owner": "US",
    "launch": "2023-03-03",
    "intldes": "2023-028AX"
-  },
-  {
-   "date": "2026-12-17",
-   "name": "STARLINK-1394",
-   "notable": false,
-   "yearsUp": 6.5,
-   "norad": 45679,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2020-06-04",
-   "intldes": "2020-035Y"
-  },
-  {
-   "date": "2026-12-17",
-   "name": "STARLINK-1480",
-   "notable": false,
-   "yearsUp": 6.5,
-   "norad": 45741,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2020-06-13",
-   "intldes": "2020-038M"
-  },
-  {
-   "date": "2026-12-17",
-   "name": "SKYKRAFT-1",
-   "notable": false,
-   "yearsUp": 4.0,
-   "norad": 55041,
-   "type": "PAY",
-   "owner": "AUS",
-   "launch": "2023-01-03",
-   "intldes": "2023-001AJ"
-  },
-  {
-   "date": "2026-12-17",
-   "name": "STARLINK-34052",
-   "notable": false,
-   "yearsUp": 1.6,
-   "norad": 63874,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2025-05-10",
-   "intldes": "2025-094L"
-  },
-  {
-   "date": "2026-12-17",
-   "name": "STARLINK-34344",
-   "notable": false,
-   "yearsUp": 1.6,
-   "norad": 64159,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2025-05-27",
-   "intldes": "2025-112P"
   }
  ],
  "debris": {
@@ -217,11 +173,6 @@
   "total": 35969,
   "up": 12531,
   "history": [
-   {
-    "date": "2026-11-09",
-    "total": 35947,
-    "up": 12542
-   },
    {
     "date": "2026-11-10",
     "total": 35947,
@@ -419,6 +370,11 @@
    },
    {
     "date": "2026-12-24",
+    "total": 35969,
+    "up": 12531
+   },
+   {
+    "date": "2026-12-25",
     "total": 35969,
     "up": 12531
    }
