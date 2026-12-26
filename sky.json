@@ -1,7 +1,40 @@
 {
- "generated": "2026-12-25T13:45:40+00:00",
+ "generated": "2026-12-26T13:01:24+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-12-24",
+   "name": "ELECTRON R/B",
+   "notable": true,
+   "yearsUp": 0.0,
+   "norad": 101679,
+   "type": "R/B",
+   "owner": "US",
+   "launch": "2026-12-14",
+   "intldes": "2026-285B"
+  },
+  {
+   "date": "2026-12-24",
+   "name": "STARLINK-33616",
+   "notable": false,
+   "yearsUp": 1.7,
+   "norad": 63385,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2025-03-26",
+   "intldes": "2025-063Y"
+  },
+  {
+   "date": "2026-12-24",
+   "name": "STARLINK-40133",
+   "notable": false,
+   "yearsUp": 0.1,
+   "norad": 101378,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2026-11-13",
+   "intldes": "2026-256W"
+  },
   {
    "date": "2026-12-23",
    "name": "STARLINK-4398",
@@ -12,6 +45,17 @@
    "owner": "US",
    "launch": "2022-08-12",
    "intldes": "2022-099B"
+  },
+  {
+   "date": "2026-12-23",
+   "name": "STARLINK-35814",
+   "notable": false,
+   "yearsUp": 1.1,
+   "norad": 66576,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2025-11-21",
+   "intldes": "2025-268V"
   },
   {
    "date": "2026-12-22",
@@ -133,39 +177,6 @@
    "owner": "US",
    "launch": "2025-01-14",
    "intldes": "2025-009N"
-  },
-  {
-   "date": "2026-12-18",
-   "name": "GLOBAL-4",
-   "notable": true,
-   "yearsUp": 7.3,
-   "norad": 44499,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2019-08-19",
-   "intldes": "2019-054E"
-  },
-  {
-   "date": "2026-12-18",
-   "name": "STARLINK-5040",
-   "notable": false,
-   "yearsUp": 4.2,
-   "norad": 53914,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2022-09-24",
-   "intldes": "2022-119AE"
-  },
-  {
-   "date": "2026-12-18",
-   "name": "STARLINK-5823",
-   "notable": false,
-   "yearsUp": 3.8,
-   "norad": 55786,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2023-03-03",
-   "intldes": "2023-028AX"
   }
  ],
  "debris": {
@@ -173,11 +184,6 @@
   "total": 35969,
   "up": 12531,
   "history": [
-   {
-    "date": "2026-11-10",
-    "total": 35947,
-    "up": 12542
-   },
    {
     "date": "2026-11-11",
     "total": 35947,
@@ -375,6 +381,11 @@
    },
    {
     "date": "2026-12-25",
+    "total": 35969,
+    "up": 12531
+   },
+   {
+    "date": "2026-12-26",
     "total": 35969,
     "up": 12531
    }
