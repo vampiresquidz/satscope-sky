@@ -1,7 +1,84 @@
 {
- "generated": "2026-12-26T13:01:24+00:00",
+ "generated": "2026-12-28T16:38:12+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-12-27",
+   "name": "SL-3 R/B",
+   "notable": true,
+   "yearsUp": 55.7,
+   "norad": 5118,
+   "type": "R/B",
+   "owner": "CIS",
+   "launch": "1971-04-07",
+   "intldes": "1971-028B"
+  },
+  {
+   "date": "2026-12-27",
+   "name": "STARLINK-1351",
+   "notable": false,
+   "yearsUp": 6.6,
+   "norad": 45697,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-06-04",
+   "intldes": "2020-035AS"
+  },
+  {
+   "date": "2026-12-27",
+   "name": "STARLINK-2033",
+   "notable": false,
+   "yearsUp": 5.9,
+   "norad": 47650,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2021-02-16",
+   "intldes": "2021-012AG"
+  },
+  {
+   "date": "2026-12-26",
+   "name": "STARLINK-1502",
+   "notable": false,
+   "yearsUp": 6.5,
+   "norad": 45764,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-06-13",
+   "intldes": "2020-038AL"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "RAVAN",
+   "notable": true,
+   "yearsUp": 10.1,
+   "norad": 41849,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2016-11-11",
+   "intldes": "2016-067B"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "STARLINK-3052",
+   "notable": false,
+   "yearsUp": 5.3,
+   "norad": 49165,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2021-09-14",
+   "intldes": "2021-082AM"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "STARLINK-32560",
+   "notable": false,
+   "yearsUp": 2.1,
+   "norad": 61982,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2024-11-14",
+   "intldes": "2024-210Z"
+  },
   {
    "date": "2026-12-24",
    "name": "ELECTRON R/B",
@@ -111,89 +188,13 @@
    "owner": "US",
    "launch": "2021-06-30",
    "intldes": "2021-059BE"
-  },
-  {
-   "date": "2026-12-20",
-   "name": "ELECTRON R/B",
-   "notable": true,
-   "yearsUp": 0.1,
-   "norad": 101258,
-   "type": "R/B",
-   "owner": "US",
-   "launch": "2026-11-02",
-   "intldes": "2026-247B"
-  },
-  {
-   "date": "2026-12-20",
-   "name": "STARLINK-4394",
-   "notable": false,
-   "yearsUp": 4.4,
-   "norad": 53467,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2022-08-12",
-   "intldes": "2022-099C"
-  },
-  {
-   "date": "2026-12-20",
-   "name": "STARLINK-30191",
-   "notable": false,
-   "yearsUp": 3.4,
-   "norad": 57413,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2023-07-20",
-   "intldes": "2023-102K"
-  },
-  {
-   "date": "2026-12-19",
-   "name": "STARLINK-1166",
-   "notable": false,
-   "yearsUp": 6.9,
-   "norad": 45060,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2020-01-29",
-   "intldes": "2020-006S"
-  },
-  {
-   "date": "2026-12-19",
-   "name": "JILIN-1 GAOFEN 03D08",
-   "notable": false,
-   "yearsUp": 4.1,
-   "norad": 54251,
-   "type": "PAY",
-   "owner": "PRC",
-   "launch": "2022-11-16",
-   "intldes": "2022-155A"
-  },
-  {
-   "date": "2026-12-19",
-   "name": "FLOCK 4G-13",
-   "notable": false,
-   "yearsUp": 1.9,
-   "norad": 62621,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2025-01-14",
-   "intldes": "2025-009N"
   }
  ],
  "debris": {
   "newThisWeek": 0,
   "total": 35969,
-  "up": 12531,
+  "up": 12529,
   "history": [
-   {
-    "date": "2026-11-11",
-    "total": 35947,
-    "up": 12542
-   },
-   {
-    "date": "2026-11-12",
-    "total": 35947,
-    "up": 12541
-   },
    {
     "date": "2026-11-13",
     "total": 35947,
@@ -388,6 +389,11 @@
     "date": "2026-12-26",
     "total": 35969,
     "up": 12531
+   },
+   {
+    "date": "2026-12-28",
+    "total": 35969,
+    "up": 12529
    }
   ]
  }
