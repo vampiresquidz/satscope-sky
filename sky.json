@@ -1,7 +1,40 @@
 {
- "generated": "2026-12-28T16:38:12+00:00",
+ "generated": "2026-12-29T14:59:40+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-12-28",
+   "name": "STARLINK-4105",
+   "notable": false,
+   "yearsUp": 4.4,
+   "norad": 53168,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2022-07-17",
+   "intldes": "2022-083AN"
+  },
+  {
+   "date": "2026-12-28",
+   "name": "STARLINK-31643",
+   "notable": false,
+   "yearsUp": 2.7,
+   "norad": 59388,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2024-04-02",
+   "intldes": "2024-062Q"
+  },
+  {
+   "date": "2026-12-28",
+   "name": "STARLINK-34436",
+   "notable": false,
+   "yearsUp": 1.5,
+   "norad": 64358,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2025-06-13",
+   "intldes": "2025-126Q"
+  },
   {
    "date": "2026-12-27",
    "name": "SL-3 R/B",
@@ -12,6 +45,17 @@
    "owner": "CIS",
    "launch": "1971-04-07",
    "intldes": "1971-028B"
+  },
+  {
+   "date": "2026-12-27",
+   "name": "STARLINK-1308",
+   "notable": false,
+   "yearsUp": 6.8,
+   "norad": 45419,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-03-18",
+   "intldes": "2020-019BM"
   },
   {
    "date": "2026-12-27",
@@ -177,29 +221,13 @@
    "owner": "US",
    "launch": "2026-12-21",
    "intldes": "2026-292AA"
-  },
-  {
-   "date": "2026-12-21",
-   "name": "HAWK-3B",
-   "notable": true,
-   "yearsUp": 5.5,
-   "norad": 48931,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2021-06-30",
-   "intldes": "2021-059BE"
   }
  ],
  "debris": {
-  "newThisWeek": 0,
-  "total": 35969,
-  "up": 12529,
+  "newThisWeek": 3,
+  "total": 35972,
+  "up": 12531,
   "history": [
-   {
-    "date": "2026-11-13",
-    "total": 35947,
-    "up": 12541
-   },
    {
     "date": "2026-11-14",
     "total": 35947,
@@ -394,6 +422,11 @@
     "date": "2026-12-28",
     "total": 35969,
     "up": 12529
+   },
+   {
+    "date": "2026-12-29",
+    "total": 35972,
+    "up": 12531
    }
   ]
  }
