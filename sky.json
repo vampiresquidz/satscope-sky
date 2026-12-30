@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-29T14:59:40+00:00",
+ "generated": "2026-12-30T14:18:14+00:00",
  "source": "CelesTrak SATCAT (celestrak.org)",
  "reentries": [
+  {
+   "date": "2026-12-29",
+   "name": "STARLINK-1664",
+   "notable": false,
+   "yearsUp": 6.2,
+   "norad": 46553,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2020-10-06",
+   "intldes": "2020-070X"
+  },
   {
    "date": "2026-12-28",
    "name": "STARLINK-4105",
@@ -15,6 +26,17 @@
   },
   {
    "date": "2026-12-28",
+   "name": "STARLINK-4758",
+   "notable": false,
+   "yearsUp": 4.3,
+   "norad": 53820,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2022-09-19",
+   "intldes": "2022-114C"
+  },
+  {
+   "date": "2026-12-28",
    "name": "STARLINK-31643",
    "notable": false,
    "yearsUp": 2.7,
@@ -23,6 +45,17 @@
    "owner": "US",
    "launch": "2024-04-02",
    "intldes": "2024-062Q"
+  },
+  {
+   "date": "2026-12-28",
+   "name": "STARLINK-32428",
+   "notable": false,
+   "yearsUp": 2.2,
+   "norad": 61666,
+   "type": "PAY",
+   "owner": "US",
+   "launch": "2024-10-26",
+   "intldes": "2024-193F"
   },
   {
    "date": "2026-12-28",
@@ -177,50 +210,6 @@
    "owner": "US",
    "launch": "2025-11-21",
    "intldes": "2025-268V"
-  },
-  {
-   "date": "2026-12-22",
-   "name": "JILIN-1 GAOFEN 3F",
-   "notable": true,
-   "yearsUp": 6.3,
-   "norad": 46458,
-   "type": "PAY",
-   "owner": "PRC",
-   "launch": "2020-09-15",
-   "intldes": "2020-065E"
-  },
-  {
-   "date": "2026-12-22",
-   "name": "HAWK-3C",
-   "notable": true,
-   "yearsUp": 5.5,
-   "norad": 48948,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2021-06-30",
-   "intldes": "2021-059BX"
-  },
-  {
-   "date": "2026-12-22",
-   "name": "HAWK-3A",
-   "notable": true,
-   "yearsUp": 5.5,
-   "norad": 48957,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2021-06-30",
-   "intldes": "2021-059CG"
-  },
-  {
-   "date": "2026-12-22",
-   "name": "STARSHIP-16",
-   "notable": false,
-   "yearsUp": 0.0,
-   "norad": 101777,
-   "type": "PAY",
-   "owner": "US",
-   "launch": "2026-12-21",
-   "intldes": "2026-292AA"
   }
  ],
  "debris": {
@@ -228,11 +217,6 @@
   "total": 35972,
   "up": 12531,
   "history": [
-   {
-    "date": "2026-11-14",
-    "total": 35947,
-    "up": 12541
-   },
    {
     "date": "2026-11-15",
     "total": 35947,
@@ -425,6 +409,11 @@
    },
    {
     "date": "2026-12-29",
+    "total": 35972,
+    "up": 12531
+   },
+   {
+    "date": "2026-12-30",
     "total": 35972,
     "up": 12531
    }
